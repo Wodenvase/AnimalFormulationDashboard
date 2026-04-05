@@ -1,0 +1,108 @@
+import { NRCRequirement } from '../types';
+
+export const nrcRequirements: NRCRequirement[] = [
+  { nutrient_id: 'vitamin_a', species: 'Broiler', stage: 'Starter (0-10d)', min: 8000, optimal: 10000, max: 15000, upper_limit: 100000, unit: 'IU/kg', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'vitamin_a', species: 'Broiler', stage: 'Grower (11-24d)', min: 6000, optimal: 8000, max: 12000, upper_limit: 100000, unit: 'IU/kg', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'vitamin_a', species: 'Broiler', stage: 'Finisher (25-42d)', min: 5000, optimal: 7500, max: 10000, upper_limit: 100000, unit: 'IU/kg', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'vitamin_d3', species: 'Broiler', stage: 'Starter (0-10d)', min: 2000, optimal: 3000, max: 5000, upper_limit: 10000, unit: 'IU/kg', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'vitamin_d3', species: 'Broiler', stage: 'Grower (11-24d)', min: 1500, optimal: 2500, max: 4000, upper_limit: 10000, unit: 'IU/kg', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'vitamin_d3', species: 'Broiler', stage: 'Finisher (25-42d)', min: 1000, optimal: 2000, max: 3000, upper_limit: 10000, unit: 'IU/kg', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'vitamin_e', species: 'Broiler', stage: 'Starter (0-10d)', min: 10, optimal: 25, max: 50, upper_limit: 1000, unit: 'IU/kg', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'vitamin_e', species: 'Broiler', stage: 'Grower (11-24d)', min: 10, optimal: 20, max: 40, upper_limit: 1000, unit: 'IU/kg', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'vitamin_e', species: 'Broiler', stage: 'Finisher (25-42d)', min: 10, optimal: 15, max: 30, upper_limit: 1000, unit: 'IU/kg', source: 'NRC', nrc_edition: '1994' },
+
+  { nutrient_id: 'lysine', species: 'Broiler', stage: 'Starter (0-10d)', min: 1.10, optimal: 1.32, max: 1.50, upper_limit: 5.0, unit: '%', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'lysine', species: 'Broiler', stage: 'Grower (11-24d)', min: 1.00, optimal: 1.20, max: 1.35, upper_limit: 5.0, unit: '%', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'lysine', species: 'Broiler', stage: 'Finisher (25-42d)', min: 0.85, optimal: 1.00, max: 1.15, upper_limit: 5.0, unit: '%', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'methionine', species: 'Broiler', stage: 'Starter (0-10d)', min: 0.50, optimal: 0.55, max: 0.65, upper_limit: 3.0, unit: '%', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'methionine', species: 'Broiler', stage: 'Grower (11-24d)', min: 0.40, optimal: 0.48, max: 0.58, upper_limit: 3.0, unit: '%', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'methionine', species: 'Broiler', stage: 'Finisher (25-42d)', min: 0.35, optimal: 0.42, max: 0.50, upper_limit: 3.0, unit: '%', source: 'NRC', nrc_edition: '1994' },
+
+  { nutrient_id: 'calcium', species: 'Broiler', stage: 'Starter (0-10d)', min: 0.90, optimal: 1.00, max: 1.20, upper_limit: 2.5, unit: '%', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'calcium', species: 'Broiler', stage: 'Grower (11-24d)', min: 0.80, optimal: 0.90, max: 1.10, upper_limit: 2.5, unit: '%', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'calcium', species: 'Broiler', stage: 'Finisher (25-42d)', min: 0.70, optimal: 0.85, max: 1.00, upper_limit: 2.5, unit: '%', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'phosphorus', species: 'Broiler', stage: 'Starter (0-10d)', min: 0.45, optimal: 0.50, max: 0.60, upper_limit: 1.5, unit: '%', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'phosphorus', species: 'Broiler', stage: 'Grower (11-24d)', min: 0.40, optimal: 0.45, max: 0.55, upper_limit: 1.5, unit: '%', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'phosphorus', species: 'Broiler', stage: 'Finisher (25-42d)', min: 0.35, optimal: 0.40, max: 0.50, upper_limit: 1.5, unit: '%', source: 'NRC', nrc_edition: '1994' },
+
+  { nutrient_id: 'me', species: 'Broiler', stage: 'Starter (0-10d)', min: 2850, optimal: 3000, max: 3150, unit: 'kcal/kg', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'me', species: 'Broiler', stage: 'Grower (11-24d)', min: 3000, optimal: 3150, max: 3300, unit: 'kcal/kg', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'me', species: 'Broiler', stage: 'Finisher (25-42d)', min: 3100, optimal: 3200, max: 3350, unit: 'kcal/kg', source: 'NRC', nrc_edition: '1994' },
+
+  { nutrient_id: 'vitamin_a', species: 'Layer', stage: 'Pullet', min: 6000, optimal: 8000, max: 12000, upper_limit: 100000, unit: 'IU/kg', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'vitamin_a', species: 'Layer', stage: 'Peak Lay', min: 8000, optimal: 10000, max: 15000, upper_limit: 100000, unit: 'IU/kg', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'vitamin_a', species: 'Layer', stage: 'Late Lay', min: 6000, optimal: 8000, max: 12000, upper_limit: 100000, unit: 'IU/kg', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'vitamin_d3', species: 'Layer', stage: 'Peak Lay', min: 2500, optimal: 3500, max: 5000, upper_limit: 10000, unit: 'IU/kg', source: 'NRC', nrc_edition: '1994' },
+
+  { nutrient_id: 'calcium', species: 'Layer', stage: 'Pullet', min: 0.90, optimal: 1.10, max: 1.30, upper_limit: 2.5, unit: '%', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'calcium', species: 'Layer', stage: 'Peak Lay', min: 3.50, optimal: 4.00, max: 4.50, upper_limit: 5.0, unit: '%', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'calcium', species: 'Layer', stage: 'Late Lay', min: 3.30, optimal: 3.80, max: 4.30, upper_limit: 5.0, unit: '%', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'lysine', species: 'Layer', stage: 'Peak Lay', min: 0.70, optimal: 0.85, max: 1.00, upper_limit: 5.0, unit: '%', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'methionine', species: 'Layer', stage: 'Peak Lay', min: 0.35, optimal: 0.45, max: 0.55, upper_limit: 3.0, unit: '%', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'me', species: 'Layer', stage: 'Peak Lay', min: 2750, optimal: 2900, max: 3050, unit: 'kcal/kg', source: 'NRC', nrc_edition: '1994' },
+
+  { nutrient_id: 'vitamin_a', species: 'Swine', stage: 'Piglet (<10kg)', min: 4000, optimal: 6000, max: 10000, upper_limit: 100000, unit: 'IU/kg', source: 'NRC', nrc_edition: '2012' },
+  { nutrient_id: 'vitamin_a', species: 'Swine', stage: 'Grower (10-50kg)', min: 3000, optimal: 5000, max: 8000, upper_limit: 100000, unit: 'IU/kg', source: 'NRC', nrc_edition: '2012' },
+  { nutrient_id: 'vitamin_a', species: 'Swine', stage: 'Finisher (50-110kg)', min: 2500, optimal: 4000, max: 7000, upper_limit: 100000, unit: 'IU/kg', source: 'NRC', nrc_edition: '2012' },
+  { nutrient_id: 'vitamin_d3', species: 'Swine', stage: 'Piglet (<10kg)', min: 400, optimal: 600, max: 1000, upper_limit: 10000, unit: 'IU/kg', source: 'NRC', nrc_edition: '2012' },
+  { nutrient_id: 'vitamin_d3', species: 'Swine', stage: 'Grower (10-50kg)', min: 350, optimal: 500, max: 800, upper_limit: 10000, unit: 'IU/kg', source: 'NRC', nrc_edition: '2012' },
+
+  { nutrient_id: 'lysine', species: 'Swine', stage: 'Piglet (<10kg)', min: 1.40, optimal: 1.55, max: 1.70, upper_limit: 5.0, unit: '%', source: 'NRC', nrc_edition: '2012' },
+  { nutrient_id: 'lysine', species: 'Swine', stage: 'Grower (10-50kg)', min: 1.00, optimal: 1.15, max: 1.30, upper_limit: 5.0, unit: '%', source: 'NRC', nrc_edition: '2012' },
+  { nutrient_id: 'lysine', species: 'Swine', stage: 'Finisher (50-110kg)', min: 0.75, optimal: 0.90, max: 1.05, upper_limit: 5.0, unit: '%', source: 'NRC', nrc_edition: '2012' },
+  { nutrient_id: 'calcium', species: 'Swine', stage: 'Piglet (<10kg)', min: 0.70, optimal: 0.85, max: 1.00, upper_limit: 2.5, unit: '%', source: 'NRC', nrc_edition: '2012' },
+  { nutrient_id: 'calcium', species: 'Swine', stage: 'Grower (10-50kg)', min: 0.60, optimal: 0.70, max: 0.85, upper_limit: 2.5, unit: '%', source: 'NRC', nrc_edition: '2012' },
+  { nutrient_id: 'phosphorus', species: 'Swine', stage: 'Grower (10-50kg)', min: 0.50, optimal: 0.60, max: 0.70, upper_limit: 1.5, unit: '%', source: 'NRC', nrc_edition: '2012' },
+
+  { nutrient_id: 'vitamin_a', species: 'Dairy Cattle', stage: 'Lactating', min: 5000, optimal: 7500, max: 12000, upper_limit: 100000, unit: 'IU/kg', source: 'NRC', nrc_edition: '2001' },
+  { nutrient_id: 'vitamin_d3', species: 'Dairy Cattle', stage: 'Lactating', min: 1500, optimal: 2500, max: 4000, upper_limit: 10000, unit: 'IU/kg', source: 'NRC', nrc_edition: '2001' },
+  { nutrient_id: 'vitamin_e', species: 'Dairy Cattle', stage: 'Lactating', min: 15, optimal: 30, max: 80, upper_limit: 1000, unit: 'IU/kg', source: 'NRC', nrc_edition: '2001' },
+  { nutrient_id: 'calcium', species: 'Dairy Cattle', stage: 'Lactating', min: 0.60, optimal: 0.75, max: 1.00, upper_limit: 2.0, unit: '%', source: 'NRC', nrc_edition: '2001' },
+  { nutrient_id: 'phosphorus', species: 'Dairy Cattle', stage: 'Lactating', min: 0.35, optimal: 0.45, max: 0.55, upper_limit: 1.0, unit: '%', source: 'NRC', nrc_edition: '2001' },
+
+  { nutrient_id: 'vitamin_a', species: 'Tilapia', stage: 'Fry', min: 4000, optimal: 6000, max: 10000, upper_limit: 100000, unit: 'IU/kg', source: 'NRC', nrc_edition: '2011' },
+  { nutrient_id: 'vitamin_a', species: 'Tilapia', stage: 'Fingerling', min: 3000, optimal: 5000, max: 8000, upper_limit: 100000, unit: 'IU/kg', source: 'NRC', nrc_edition: '2011' },
+  { nutrient_id: 'vitamin_a', species: 'Tilapia', stage: 'Grow-out', min: 2500, optimal: 4000, max: 7000, upper_limit: 100000, unit: 'IU/kg', source: 'NRC', nrc_edition: '2011' },
+  { nutrient_id: 'vitamin_d3', species: 'Tilapia', stage: 'Grow-out', min: 1000, optimal: 1500, max: 2500, upper_limit: 10000, unit: 'IU/kg', source: 'NRC', nrc_edition: '2011' },
+  { nutrient_id: 'vitamin_c', species: 'Tilapia', stage: 'Grow-out', min: 50, optimal: 100, max: 200, upper_limit: 5000, unit: 'mg/kg', source: 'NRC', nrc_edition: '2011' },
+  { nutrient_id: 'lysine', species: 'Tilapia', stage: 'Grow-out', min: 1.43, optimal: 1.60, max: 1.80, upper_limit: 5.0, unit: '%', source: 'NRC', nrc_edition: '2011' },
+
+  { nutrient_id: 'vitamin_a', species: 'Salmon', stage: 'Smolt', min: 2500, optimal: 4000, max: 8000, upper_limit: 100000, unit: 'IU/kg', source: 'NRC', nrc_edition: '2011' },
+  { nutrient_id: 'vitamin_a', species: 'Salmon', stage: 'Grow-out', min: 2000, optimal: 3500, max: 6000, upper_limit: 100000, unit: 'IU/kg', source: 'NRC', nrc_edition: '2011' },
+  { nutrient_id: 'vitamin_c', species: 'Salmon', stage: 'Grow-out', min: 50, optimal: 100, max: 150, upper_limit: 5000, unit: 'mg/kg', source: 'NRC', nrc_edition: '2011' },
+  { nutrient_id: 'vitamin_e', species: 'Salmon', stage: 'Grow-out', min: 50, optimal: 100, max: 200, upper_limit: 1000, unit: 'IU/kg', source: 'NRC', nrc_edition: '2011' },
+  { nutrient_id: 'epa', species: 'Salmon', stage: 'Grow-out', min: 0.5, optimal: 1.0, max: 2.0, unit: '%', source: 'NRC', nrc_edition: '2011' },
+  { nutrient_id: 'dha', species: 'Salmon', stage: 'Grow-out', min: 0.5, optimal: 1.0, max: 2.0, unit: '%', source: 'NRC', nrc_edition: '2011' },
+
+  { nutrient_id: 'vitamin_a', species: 'Shrimp', stage: 'Post-larvae', min: 3000, optimal: 5000, max: 8000, upper_limit: 100000, unit: 'IU/kg', source: 'Industry', nrc_edition: 'N/A' },
+  { nutrient_id: 'vitamin_c', species: 'Shrimp', stage: 'Grow-out', min: 100, optimal: 200, max: 400, upper_limit: 5000, unit: 'mg/kg', source: 'Industry', nrc_edition: 'N/A' },
+  { nutrient_id: 'lysine', species: 'Shrimp', stage: 'Grow-out', min: 1.60, optimal: 1.80, max: 2.00, upper_limit: 5.0, unit: '%', source: 'Industry', nrc_edition: 'N/A' },
+
+  { nutrient_id: 'vitamin_b1', species: 'Broiler', stage: 'Starter (0-10d)', min: 2.0, optimal: 3.0, max: 5.0, upper_limit: 1000, unit: 'mg/kg', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'vitamin_b2', species: 'Broiler', stage: 'Starter (0-10d)', min: 3.5, optimal: 5.0, max: 8.0, upper_limit: 500, unit: 'mg/kg', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'vitamin_b3', species: 'Broiler', stage: 'Starter (0-10d)', min: 30, optimal: 50, max: 80, upper_limit: 3000, unit: 'mg/kg', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'vitamin_b5', species: 'Broiler', stage: 'Starter (0-10d)', min: 10, optimal: 15, max: 20, upper_limit: 1000, unit: 'mg/kg', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'vitamin_b6', species: 'Broiler', stage: 'Starter (0-10d)', min: 3.5, optimal: 5.0, max: 8.0, upper_limit: 1000, unit: 'mg/kg', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'vitamin_b12', species: 'Broiler', stage: 'Starter (0-10d)', min: 0.01, optimal: 0.015, max: 0.025, upper_limit: 50, unit: 'mg/kg', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'choline', species: 'Broiler', stage: 'Starter (0-10d)', min: 1300, optimal: 1500, max: 2000, upper_limit: 10000, unit: 'mg/kg', source: 'NRC', nrc_edition: '1994' },
+
+  { nutrient_id: 'zinc', species: 'Broiler', stage: 'Starter (0-10d)', min: 60, optimal: 80, max: 120, upper_limit: 1000, unit: 'mg/kg', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'iron', species: 'Broiler', stage: 'Starter (0-10d)', min: 60, optimal: 80, max: 120, upper_limit: 500, unit: 'mg/kg', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'copper', species: 'Broiler', stage: 'Starter (0-10d)', min: 6, optimal: 8, max: 15, upper_limit: 250, unit: 'mg/kg', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'manganese', species: 'Broiler', stage: 'Starter (0-10d)', min: 60, optimal: 80, max: 120, upper_limit: 500, unit: 'mg/kg', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'selenium', species: 'Broiler', stage: 'Starter (0-10d)', min: 0.15, optimal: 0.20, max: 0.30, upper_limit: 5, unit: 'mg/kg', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'iodine', species: 'Broiler', stage: 'Starter (0-10d)', min: 0.35, optimal: 0.50, max: 1.0, upper_limit: 10, unit: 'mg/kg', source: 'NRC', nrc_edition: '1994' },
+
+  { nutrient_id: 'threonine', species: 'Broiler', stage: 'Starter (0-10d)', min: 0.73, optimal: 0.85, max: 1.00, upper_limit: 3.0, unit: '%', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'tryptophan', species: 'Broiler', stage: 'Starter (0-10d)', min: 0.18, optimal: 0.22, max: 0.28, upper_limit: 1.5, unit: '%', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'arginine', species: 'Broiler', stage: 'Starter (0-10d)', min: 1.10, optimal: 1.25, max: 1.45, upper_limit: 5.0, unit: '%', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'isoleucine', species: 'Broiler', stage: 'Starter (0-10d)', min: 0.73, optimal: 0.85, max: 1.00, upper_limit: 3.0, unit: '%', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'leucine', species: 'Broiler', stage: 'Starter (0-10d)', min: 1.09, optimal: 1.25, max: 1.50, upper_limit: 4.0, unit: '%', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'valine', species: 'Broiler', stage: 'Starter (0-10d)', min: 0.82, optimal: 0.95, max: 1.15, upper_limit: 3.0, unit: '%', source: 'NRC', nrc_edition: '1994' },
+
+  { nutrient_id: 'linoleic_acid', species: 'Broiler', stage: 'Starter (0-10d)', min: 1.0, optimal: 1.5, max: 3.0, upper_limit: 10.0, unit: '%', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'sodium', species: 'Broiler', stage: 'Starter (0-10d)', min: 0.15, optimal: 0.20, max: 0.30, upper_limit: 0.5, unit: '%', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'chloride', species: 'Broiler', stage: 'Starter (0-10d)', min: 0.15, optimal: 0.20, max: 0.30, upper_limit: 0.5, unit: '%', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'potassium', species: 'Broiler', stage: 'Starter (0-10d)', min: 0.30, optimal: 0.40, max: 0.60, upper_limit: 2.0, unit: '%', source: 'NRC', nrc_edition: '1994' },
+  { nutrient_id: 'magnesium', species: 'Broiler', stage: 'Starter (0-10d)', min: 500, optimal: 600, max: 800, upper_limit: 3000, unit: 'mg/kg', source: 'NRC', nrc_edition: '1994' }
+];
